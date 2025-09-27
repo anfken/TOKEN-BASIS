@@ -1,0 +1,18 @@
+# 1. Buka folder project
+cd path/to/project
+
+# 2. Inisialisasi git
+git init
+
+# 3. Tambahkan remote repository
+git remote add origin https://github.com/username/my-project.git
+
+# 4. Tambahkan semua file
+git add .
+
+# 5. Commit perubahan
+git commit -m "First commit"
+
+# 6. Push ke GitHub
+git branch -M main
+git push -u origin main
